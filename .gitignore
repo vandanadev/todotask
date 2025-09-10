@@ -1,0 +1,78 @@
+# -------------------------
+# .NET / ASP.NET Core
+# -------------------------
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.log
+*.cache
+*.pdb
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# EF Core / SQLite
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# VS / Rider / IDE
+.vs/
+.vscode/
+.idea/
+*.ncrunchsolution
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# -------------------------
+# Node / React
+# -------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+package-lock.json
+.pnpm-debug.log
+coverage/
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# React build output
+todo-frontend/build/
+
+# -------------------------
+# Docker
+# -------------------------
+.docker/
+docker-compose.override.yml
+*.pid
+*.seed
+*.tar
+
+# -------------------------
+# Environment & Secrets
+# -------------------------
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# -------------------------
+# OS & Misc
+# -------------------------
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+~$*
